@@ -9,3 +9,8 @@
 
 Evidências: 29 testes Vitest, 22 verificações de navegador e build OK em 2026-12-29.
 Não ensaiados: Safari/iOS, codecs de vídeo e dispositivo Android real.
+
+## project3 — app Android
+- [x] Registrar em project3 a resposta "Funcionar independentemente".
+- [ ] Criar PRD e roadmap do project3.
+- [ ] App Android independente: receber arquivo do WhatsApp ("Abrir com") e salvar a cópia original.
